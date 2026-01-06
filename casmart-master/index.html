@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casmart - Biggest shopping center</title>
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <div class="overlay" data-overlay></div>
+
+      <div class="header-search">
+        <input type="search" name="search" placeholder="Search Product..." class="input-field">
+
+        <button class="search-btn" aria-label="Search">
+          <ion-icon name="search-outline"></ion-icon>
+        </button>
+      </div>
+
+      <a href="#" class="logo">
+        <img src="./assets/images/logo.svg" alt="Casmart logo" width="130" height="31">
+      </a>
+
+      <div class="header-actions">
+
+        <button class="header-action-btn">
+          <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+
+          <p class="header-action-label">Sign in</p>
+        </button>
+
+        <button class="header-action-btn">
+          <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+
+          <p class="header-action-label">Search</p>
+        </button>
+
+        <button class="header-action-btn">
+          <ion-icon name="cart-outline" aria-hidden="true"></ion-icon>
+
+          <p class="header-action-label">Cart</p>
+
+          <div class="btn-badge green" aria-hidden="true">3</div>
+        </button>
+
+        <button class="header-action-btn">
+          <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+
+          <p class="header-action-label">Wishlisht</p>
+
+          <div class="btn-badge" aria-hidden="true">2</div>
+        </button>
+
+      </div>
+
+      <button class="nav-open-btn" data-nav-open-btn aria-label="Open Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar" data-navbar>
+
+        <div class="navbar-top">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" alt="Casmart logo" width="130" height="31">
+          </a>
+
+          <button class="nav-close-btn" data-nav-close-btn aria-label="Close Menu">
+            <ion-icon name="close-outline"></ion-icon>
+          </button>
+
+        </div>
+
+        <ul class="navbar-list">
+
+          <li>
+            <a href="#home" class="navbar-link">Home</a>
+          </li>
+
+          <li>
+            <a href="#Shop" class="navbar-link">Shop</a>
+          </li>
+
+          <li>
+            <a href="#about" class="navbar-link">About</a>
+          </li>
+
+          <li>
+            <a href="#Blog" class="navbar-link">Blog</a>
+          </li>
+
+          <li>
+            <a href="#Contact" class="navbar-link">Contact</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="hero" id="home" style="background-image: url('./assets/images/hero-banner.jpg')">
+        <div class="container">
+
+          <div class="hero-content">
+
+            <p class="hero-subtitle">Fashion Everyday</p>
+
+            <h2 class="h1 hero-title">Unrivalled Fashion House</h2>
+
+            <button class="btn btn-primary">Shop Now</button>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SERVICE
+      -->
+
+      <section class="service">
+        <div class="container">
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-item-icon">
+                <img src="./assets/images/service-icon-1.svg" alt="Service icon">
+              </div>
+
+              <div class="service-content">
+                <p class="service-item-title">Free Shipping</p>
+
+                <p class="service-item-text">On All Order Over $599</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-item-icon">
+                <img src="./assets/images/service-icon-2.svg" alt="Service icon">
+              </div>
+
+              <div class="service-content">
+                <p class="service-item-title">Easy Returns</p>
+
+                <p class="service-item-text">30 Day Returns Policy</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-item-icon">
+                <img src="./assets/images/service-icon-3.svg" alt="Service icon">
+              </div>
+
+              <div class="service-content">
+                <p class="service-item-title">Secure Payment</p>
+
+                <p class="service-item-text">100% Secure Gaurantee</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-item-icon">
+                <img src="./assets/images/service-icon-4.svg" alt="Service icon">
+              </div>
+
+              <div class="service-content">
+                <p class="service-item-title">Special Support</p>
+
+                <p class="service-item-text">24/7 Dedicated Support</p>
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #CATEGORY
+      -->
+
+      <section class="section category" id="Shop">
+        <div class="container">
+
+          <ul class="category-list">
+
+            <li class="category-item">
+              <figure class="category-banner">
+                <img src="./assets/images/category-1.jpg" alt="Sunglass & eye" loading="lazy" width="510" height="600"
+                  class="w-100">
+              </figure>
+
+              <a href="#" class="btn btn-secondary">Sunglass & Eye</a>
+            </li>
+
+            <li class="category-item">
+              <figure class="category-banner">
+                <img src="./assets/images/category-2.jpg" alt="Active & outdoor" loading="lazy" width="510" height="600"
+                  class="w-100">
+              </figure>
+
+              <a href="#" class="btn btn-secondary">Active & Outdoor</a>
+            </li>
+
+            <li class="category-item">
+              <figure class="category-banner">
+                <img src="./assets/images/category-3.jpg" alt="Winter wear" loading="lazy" width="510" height="600"
+                  class="w-100">
+              </figure>
+
+              <a href="#" class="btn btn-secondary">Winter Wear</a>
+            </li>
+
+            <li class="category-item">
+              <figure class="category-banner">
+                <img src="./assets/images/category-4.jpg" alt="Exclusive footwear" loading="lazy" width="510"
+                  height="600" class="w-100">
+              </figure>
+
+              <a href="#" class="btn btn-secondary">Exclusive Footwear</a>
+            </li>
+
+            <li class="category-item">
+              <figure class="category-banner">
+                <img src="./assets/images/category-5.jpg" alt="Jewelry" loading="lazy" width="510" height="600"
+                  class="w-100">
+              </figure>
+
+              <a href="#" class="btn btn-secondary">Jewelry</a>
+            </li>
+
+            <li class="category-item">
+              <figure class="category-banner">
+                <img src="./assets/images/category-6.jpg" alt="Sports cap" loading="lazy" width="510" height="600"
+                  class="w-100">
+              </figure>
+
+              <a href="#" class="btn btn-secondary">Sports Cap</a>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+<section class="section about" id="about">
+  <div class="container about-container">
+
+    <div class="about-image">
+      <img src="data:image/jpeg;base64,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" alt="About Casmart">
+    </div>
+
+    <div class="about-content">
+      <h2 class="h2 section-title">About Casmart</h2>
+
+      <p class="about-text">
+        Casmart is a modern online shopping platform that delivers high-quality fashion
+        products for men and women. We focus on style, comfort, and affordability.
+      </p>
+
+      <p class="about-text">
+        Our mission is to provide customers with a smooth shopping experience,
+        secure payments, and fast delivery. Casmart brings the latest trends
+        directly to your doorstep.
+      </p>
+
+      <ul class="about-list">
+        <li>✔ Premium quality products</li>
+        <li>✔ Secure and trusted payments</li>
+        <li>✔ Fast & free delivery</li>
+        <li>✔ 24/7 customer support</li>
+      </ul>
+
+      <button class="btn btn-primary">Learn More</button>
+    </div>
+
+  </div>
+</section>
+
+      <!-- 
+        - #PRODUCT
+      -->
+
+      <section class="section product" id="Blog">
+        <div class="container">
+
+          <h2 class="h2 section-title">Products of the week</h2>
+
+          <ul class="filter-list">
+
+            <li>
+              <button class="filter-btn  active">Best Seller</button>
+            </li>
+
+            <li>
+              <button class="filter-btn">Hot Collection</button>
+            </li>
+
+            <li>
+              <button class="filter-btn">Trendy</button>
+            </li>
+
+            <li>
+              <button class="filter-btn">New Arrival</button>
+            </li>
+
+          </ul>
+
+          <ul class="product-list">
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-1.jpg" alt="Varsi Leather Bag" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-badge red"> -25%</div>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Varsi Leather Bag</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="48.75">&pound;48.75</data>
+
+                    <data value="65.00">&pound;65.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-2.jpg" alt="Fit Twill Shirt for Woman" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-badge green"> New</div>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Fit Twill Shirt for Woman</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="62.00">&pound;62.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-3.jpg" alt="Grand Atlantic Chukka Boots" loading="lazy"
+                      width="800" height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Grand Atlantic Chukka Boots</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="32.00">&pound;32.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-4.jpg" alt="Women's Faux-Trim Shirt" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Women's Faux-Trim Shirt</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="84.00">&pound;84.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-5.jpg" alt="Soft Touch Interlock Polo" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Soft Touch Interlock Polo</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="45.00">&pound;45.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-6.jpg" alt="Casmart Smart Watch" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Casmart Smart Watch</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="30.00">&pound;30.00</data>
+
+                    <data value="38.00">&pound;38.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-7.jpg" alt="Casmart Smart Glass" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Casmart Smart Glass</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="25.00">&pound;25.00</data>
+
+                    <data value="39.00">&pound;39.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-8.jpg" alt="Cotton Shirt for Men" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Cotton Shirt for Men</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="85.00">&pound;85.00</data>
+
+                    <data value="99.00">&pound;99.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-9.jpg" alt="Double-breasted Blazer" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Double-breasted Blazer</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="32.00">&pound;32.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="product-card">
+
+                <figure class="card-banner">
+
+                  <a href="#">
+                    <img src="./assets/images/product-10.jpg" alt="Ribbed Cotton Bodysuits" loading="lazy" width="800"
+                      height="1034" class="w-100">
+                  </a>
+
+                  <div class="card-badge green">New</div>
+
+                  <div class="card-actions">
+
+                    <button class="card-action-btn" aria-label="Quick view">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+
+                    <button class="card-action-btn cart-btn">
+                      <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                      <p>Add to Cart</p>
+                    </button>
+
+                    <button class="card-action-btn" aria-label="Add to Whishlist">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+
+                  </div>
+
+                </figure>
+
+                <div class="card-content">
+                  <h3 class="h4 card-title">
+                    <a href="#">Ribbed Cotton Bodysuits</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data value="71.00">&pound;71.00</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+          <button class="btn btn-outline">View All Products</button>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #BLOG
+      -->
+
+      <section class="section blog" id="Blog">
+        <div class="container">
+
+          <h2 class="h2 section-title">Latest fashion news</h2>
+
+          <ul class="blog-list">
+
+            <li>
+              <div class="blog-card">
+
+                <figure class="card-banner">
+                  <a href="#">
+                    <img src="./assets/images/blog-1.jpg" alt="Worthy Cyber Monday Fashion From Casmart" loading="lazy"
+                      width="1020" height="700" class="w-100">
+                  </a>
+                </figure>
+
+                <div class="card-content">
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <ion-icon name="folder-open-outline"></ion-icon>
+
+                      <a href="#" class="card-meta-link">Fashion</a>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <ion-icon name="time-outline"></ion-icon>
+
+                      <a href="#" class="card-meta-link">
+                        <time datetime="2021-03-31">31 Mar 2021</time>
+                      </a>
+                    </li>
+
+                  </ul>
+
+                  <h3 class="h3 card-title">
+                    <a href="#">Worthy Cyber Monday Fashion From Casmart</a>
+                  </h3>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="blog-card">
+
+                <figure class="card-banner">
+                  <a href="#">
+                    <img src="./assets/images/blog-2.jpg" alt="Holiday Home Decoration I’ve Recently Ordered"
+                      loading="lazy" width="1020" height="700" class="w-100">
+                  </a>
+                </figure>
+
+                <div class="card-content">
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <ion-icon name="folder-open-outline"></ion-icon>
+
+                      <a href="#" class="card-meta-link">Fashion</a>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <ion-icon name="time-outline"></ion-icon>
+
+                      <a href="#" class="card-meta-link">
+                        <time datetime="2021-03-31">31 Mar 2021</time>
+                      </a>
+                    </li>
+
+                  </ul>
+
+                  <h3 class="h3 card-title">
+                    <a href="#">Holiday Home Decoration I’ve Recently Ordered</a>
+                  </h3>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="blog-card">
+
+                <figure class="card-banner">
+                  <a href="#">
+                    <img src="./assets/images/blog-3.jpg" alt="Unique Ideas for Fashion You Haven’t heard yet"
+                      loading="lazy" width="1020" height="700" class="w-100">
+                  </a>
+                </figure>
+
+                <div class="card-content">
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <ion-icon name="folder-open-outline"></ion-icon>
+
+                      <a href="#" class="card-meta-link">Fashion</a>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <ion-icon name="time-outline"></ion-icon>
+
+                      <a href="#" class="card-meta-link">
+                        <time datetime="2021-03-31">31 Mar 2021</time>
+                      </a>
+                    </li>
+
+                  </ul>
+
+                  <h3 class="h3 card-title">
+                    <a href="#">Unique Ideas for Fashion You Haven’t heard yet</a>
+                  </h3>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #NEWSLETTER
+      -->
+
+      <section class="section newsletter" id="Contact">
+        <div class="container">
+
+          <div class="newsletter-card" style="background-image: url('./assets/images/newsletter-bg.png')">
+
+            <h2 class="card-title">Subscribe Newsletter</h2>
+
+            <p class="card-text">
+              Enter your email below to be the first to know about new collections and product launches.
+            </p>
+
+            <form action="" class="card-form">
+
+              <div class="input-wrapper">
+                <ion-icon name="mail-outline"></ion-icon>
+
+                <input type="email" name="emal" placeholder="Enter your email" required class="input-field">
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                <span>Subscribe</span>
+
+                <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+              </button>
+
+            </form>
+
+          </div>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer" id="Contact">
+
+    <div class="footer-top">
+      <div class="container">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" alt="Casmart logo">
+          </a>
+
+          <p class="footer-text">
+            Casmart is a fashion theme for presents a complete wardrobe of uniquely crafted Ethnic Wear, Casuals, Edgy
+            Denims, &
+            Accessories inspired from the most contemporary
+          </p>
+
+          <ul class="social-list">
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-facebook"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-instagram"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-pinterest"></ion-icon>
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Information</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">About Company</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Payment Type</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Awards Winning</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">World Media Partner</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Become an Agent</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Refund Policy</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Category</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Handbags & Wallets</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Women's Clothing</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Plus Sizes</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Complete Your Look</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Baby Corner</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Man & Woman Shoe</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Help & Support</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Dealers & Agents</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">FAQ Information</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Return Policy</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Shipping & Delivery</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Order Tranking</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">List of Shops</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <p class="copyright">
+          &copy; 2022 <a href="#">codewithsadee</a>. All Rights Reserved
+        </p>
+
+        <ul class="footer-bottom-list">
+
+          <li>
+            <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-bottom-link">Terms & Conditions</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-bottom-link">Sitemap</a>
+          </li>
+
+        </ul>
+
+        <div class="payment">
+          <p class="payment-title">We Support</p>
+
+          <img src="./assets/images/payment-img.png" alt="Online payment logos" class="payment-img">
+        </div>
+
+      </div>
+    </div>
+
+  </footer>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
